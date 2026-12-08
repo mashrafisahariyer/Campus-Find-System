@@ -1,0 +1,7 @@
+## Group Members & Contribution
+
+| Student ID | Member Name | Responsibilities |
+| :--- | :--- | :--- |
+| 41240202343 | Sahariyer Rahman | Java JDBC connectivity, SQL CRUD implementation, and GitHub repository setup |
+| 41240202344 | Md Maruf Biswas | ER diagram design, database schema normalization, and `schema.sql` script |
+| 41240202199 | Tanjil Opu | Application menu logic, input validation, system testing, and project documentation |
